@@ -140,9 +140,3 @@ document.getElementById('btn-theme').addEventListener('click', () => {
   document.body.classList.toggle('soft-slate');
 });
 
-document.getElementById('btn-replay').addEventListener('click', () => {
-  const frame = document.getElementById('logo-frame');
-  const clone = frame.cloneNode(true);
-  frame.parentNode.replaceChild(clone, frame);
-  initConstellations();
-});

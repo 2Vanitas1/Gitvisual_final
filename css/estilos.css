@@ -158,7 +158,6 @@ body {
   animation: backLightIn 1.2s ease-out forwards 0.25s, backLightPulse 4.2s ease-in-out infinite 1.5s;
 }
 
-/* Onda expansiva al iniciar */
 .pulse-ring {
   position: absolute;
   width: 150px;
@@ -290,4 +289,36 @@ body {
 @media (max-width: 600px) {
   .topbar { padding: 0.75rem 1rem; }
   .badge-status span { display: none; }
+}
+.menu {
+  pointer-events: auto;
+  display: flex;
+  gap: 0.3rem;
+  background: var(--ui-card);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--ui-border);
+  padding: 0.35rem 0.5rem;
+  border-radius: 999px;
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.25);
+}
+
+.menu a {
+  color: var(--ui-text);
+  text-decoration: none;
+  font-size: 0.76rem;
+  font-weight: 600;
+  padding: 0.38rem 0.8rem;
+  border-radius: 999px;
+  transition: all 0.25s ease;
+}
+
+.menu a:hover {
+  background: var(--neon-cyan);
+  color: #031018;
+  box-shadow: 0 0 14px var(--neon-rim);
+}
+
+@media (max-width: 900px) {
+  .menu { display: none; }
 }
