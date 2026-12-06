@@ -140,3 +140,71 @@ document.getElementById('btn-theme').addEventListener('click', () => {
   document.body.classList.toggle('soft-slate');
 });
 
+
+
+const menu = document.querySelector('.menu');
+const menuWrap = document.querySelector('.menu-wrap');
+const items = Array.from(menu.querySelectorAll('a'));
+const prevBtn = document.getElementById('menu-prev');
+const nextBtn = document.getElementById('menu-next');
+const mobileQuery = window.matchMedia('(max-width: 900px)');
+let start = 0;
+
+function renderMenu() {
+  items.forEach((a) => (a.style.display = ''));
+
+  if (!mobileQuery.matches) {
+    menuWrap.classList.remove('has-overflow');
+    return;
+  }
+
+  const cs = getComputedStyle(menu);
+  const avail = menu.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
+  const gap = parseFloat(cs.columnGap) || 0;
+  const widths = items.map((a) => a.offsetWidth);
+  const total = widths.reduce((s, w) => s + w, 0) + gap * (items.length - 1);
+
+  if (total <= avail) {
+    menuWrap.classList.remove('has-overflow');
+    return;
+  }
+  menuWrap.classList.add('has-overflow');
+
+  const fit = (s) => {
+    let used = 0, c = 0;
+    for (let i = s; i < items.length; i++) {
+      const need = widths[i] + (c ? gap : 0);
+      if (used + need > avail) break;
+      used += need;
+      c++;
+    }
+    return Math.max(c, 1);
+  };
+
+  let maxStart = 0;
+  while (maxStart + fit(maxStart) < items.length) maxStart++;
+  start = Math.min(start, maxStart);
+
+  const count = fit(start);
+  items.forEach((a, i) => {
+    a.style.display = i >= start && i < start + count ? '' : 'none';
+  });
+
+  prevBtn.disabled = start === 0;
+  nextBtn.disabled = start >= maxStart;
+  menu.dataset.maxStart = maxStart;
+  menu.dataset.count = count;
+}
+
+prevBtn.addEventListener('click', () => {
+  start = Math.max(0, start - Number(menu.dataset.count));
+  renderMenu();
+});
+
+nextBtn.addEventListener('click', () => {
+  start = Math.min(Number(menu.dataset.maxStart), start + Number(menu.dataset.count));
+  renderMenu();
+});
+
+window.addEventListener('resize', renderMenu);
+renderMenu();
