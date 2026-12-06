@@ -319,6 +319,57 @@ body {
   box-shadow: 0 0 14px var(--neon-rim);
 }
 
+.menu-wrap {
+  pointer-events: auto;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.menu-arrow {
+  display: none;
+  place-items: center;
+  flex-shrink: 0;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  border: 1px solid var(--neon-cyan);
+  background: var(--ui-card);
+  color: var(--neon-cyan);
+  font-size: 0.8rem;
+  cursor: pointer;
+  box-shadow: 0 0 12px var(--neon-rim);
+  transition: all 0.25s ease;
+}
+
+.menu-arrow:hover {
+  background: var(--neon-cyan);
+  color: #031018;
+}
+
+
+
+
+
+
+
+
+
 @media (max-width: 900px) {
-  .menu { display: none; }
+  .topbar { flex-wrap: wrap; gap: 0.6rem; }
+  .menu-wrap { order: 3; width: 100%; }
+  .menu {
+    flex: 1;
+    min-width: 0;
+    overflow: hidden;
+    justify-content: center;
+  }
+  .menu a { white-space: nowrap; }
+  .menu-wrap.has-overflow .menu-arrow { display: grid; }
+}
+
+.menu-arrow:disabled {
+  opacity: 0.35;
+  cursor: default;
+  box-shadow: none;
 }
