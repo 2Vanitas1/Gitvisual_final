@@ -142,15 +142,6 @@ document.getElementById('btn-theme').addEventListener('click', () => {
 
 
 
-
-
-
-
-//ARREGLO MENU PRUEVA 1
-
-
-
-
 const menu = document.querySelector('.menu');
 const menuWrap = document.querySelector('.menu-wrap');
 const items = Array.from(menu.querySelectorAll('a'));
