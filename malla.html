@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Malla curricular | APSTI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/transicion.css" />
+  <link rel="stylesheet" href="css/modulo.css" />
+  <link rel="stylesheet" href="css/malla.css" />
+</head>
+<body>
+
+  <div class="m-head">
+    <canvas id="lluvia-canvas" class="lluvia"></canvas>
+
+    <header class="m-topbar">
+      <div class="m-badge">
+        <a href="index.html" data-transition>← APSTI</a>
+      </div>
+      <nav class="m-nav">
+        <a href="carrera.html" data-transition>Carrera</a>
+        <a href="malla.html" class="active">Malla</a>
+        <a href="#">Tecnologías</a>
+        <a href="#">Proyectos</a>
+        <a href="#">Campo laboral</a>
+        <a href="#">Contacto</a>
+      </nav>
+    </header>
+
+    <section class="m-hero">
+      <h1>Malla curricular</h1>
+      <p class="m-sub">Seis semestres, tres módulos formativos</p>
+      <p class="lead">
+        El programa se organiza en 3 módulos de 2 semestres cada uno.
+        Elige un módulo para ver sus unidades didácticas y créditos.
+      </p>
+      <div class="m-chips">
+        <span>3 módulos</span>
+        <span>6 semestres</span>
+        <span>131 créditos</span>
+      </div>
+    </section>
+  </div>
+
+  <main class="m-main">
+
+    <section class="m-section" id="modulos">
+      <h2>Elige un módulo formativo</h2>
+      <p class="intro">Cada módulo agrupa dos semestres y se puede consultar por separado.</p>
+
+      <div class="leyenda">
+        <span class="tag eq">Equipos y sistemas</span>
+        <span class="tag red">Redes e infraestructura</span>
+        <span class="tag prog">Programación y datos</span>
+        <span class="tag seg">Seguridad</span>
+        <span class="tag gen">Formación general</span>
+      </div>
+
+      <div class="mod-cards">
+        <button class="mod-card" type="button" data-target="panel-1" aria-controls="panel-1" aria-pressed="false">
+          <span class="mod-num">Módulo formativo 1</span>
+          <span class="mod-title">Equipos, sistemas operativos y redes</span>
+          <span class="mod-sems">Semestres I y II</span>
+          <span class="mod-cred">38 créditos</span>
+          <span class="mod-more">Ver unidades didácticas →</span>
+        </button>
+
+        <button class="mod-card" type="button" data-target="panel-2" aria-controls="panel-2" aria-pressed="false">
+          <span class="mod-num">Módulo formativo 2</span>
+          <span class="mod-title">Seguridad, programación y bases de datos</span>
+          <span class="mod-sems">Semestres III y IV</span>
+          <span class="mod-cred">38 créditos</span>
+          <span class="mod-more">Ver unidades didácticas →</span>
+        </button>
+
+        <button class="mod-card pendiente" type="button" data-target="panel-3" aria-controls="panel-3" aria-pressed="false">
+          <span class="mod-num">Módulo formativo 3</span>
+          <span class="mod-title">????????</span>
+          <span class="mod-sems">Semestres V y VI</span>
+          <span class="mod-cred">?? créditos</span>
+          <span class="mod-more">Ver unidades didácticas →</span>
+        </button>
+      </div>
+
+      <p class="hint" id="malla-hint">Selecciona un módulo para ver sus semestres.</p>
+
+      <!-- ========== MODULO 1 ========== -->
+      <div class="panel" id="panel-1" hidden>
+        <h3 class="panel-title">Módulo formativo 1 · Semestres I y II</h3>
+        <div class="grid-2">
+
+          <article class="semestre">
+            <header>
+              <h3>Semestre I</h3>
+              <span class="total">20 créditos</span>
+            </header>
+            <ul class="unidades">
+              <li><span class="letra">A</span><span class="nombre">Mantenimiento de Equipos Informáticos</span><span class="tag eq">Equipos</span><span class="cred">5</span></li>
+              <li><span class="letra">B</span><span class="nombre">Instalación de Sistemas Operativos</span><span class="tag eq">Equipos</span><span class="cred">3</span></li>
+              <li><span class="letra">C</span><span class="nombre">Administración de Centros de Procesamiento de Datos</span><span class="tag red">Redes</span><span class="cred">3</span></li>
+              <li><span class="letra">D</span><span class="nombre">Diseño de Redes de Comunicación</span><span class="tag red">Redes</span><span class="cred">4</span></li>
+              <li><span class="letra">E</span><span class="nombre">Comunicación Efectiva</span><span class="tag gen">General</span><span class="cred">3</span></li>
+              <li><span class="letra">F</span><span class="nombre">Ofimática Empresarial</span><span class="tag gen">General</span><span class="cred">2</span></li>
+            </ul>
+          </article>
+
+          <article class="semestre">
+            <header>
+              <h3>Semestre II</h3>
+              <span class="total">18 créditos</span>
+            </header>
+            <ul class="unidades">
+              <li><span class="letra">A</span><span class="nombre">Reparación de Equipos de Cómputo</span><span class="tag eq">Equipos</span><span class="cred">5</span></li>
+              <li><span class="letra">B</span><span class="nombre">Instalación y Configuración de Redes de Comunicación</span><span class="tag red">Redes</span><span class="cred">4</span></li>
+              <li><span class="letra">C</span><span class="nombre">Administración de Redes de Comunicación</span><span class="tag red">Redes</span><span class="cred">3</span></li>
+              <li><span class="letra">D</span><span class="nombre">Implementación y Monitoreo de Servidores de Red</span><span class="tag red">Redes</span><span class="cred">4</span></li>
+              <li><span class="letra">E</span><span class="nombre">Comportamiento Ético</span><span class="tag gen">General</span><span class="cred">2</span></li>
+            </ul>
+          </article>
+
+        </div>
+      </div>
+
+      <!-- ========== MODULO 2 ========== -->
+      <div class="panel" id="panel-2" hidden>
+        <h3 class="panel-title">Módulo formativo 2 · Semestres III y IV</h3>
+        <div class="grid-2">
+
+          <article class="semestre">
+            <header>
+              <h3>Semestre III</h3>
+              <span class="total">19 créditos</span>
+            </header>
+            <ul class="unidades">
+              <li><span class="letra">A</span><span class="nombre">Seguridad Informática</span><span class="tag seg">Seguridad</span><span class="cred">3</span></li>
+              <li><span class="letra">B</span><span class="nombre">Análisis y Diseño de Sistemas</span><span class="tag prog">Programación</span><span class="cred">3</span></li>
+              <li><span class="letra">C</span><span class="nombre">Algoritmos y Fundamentos de Programación</span><span class="tag prog">Programación</span><span class="cred">5</span></li>
+              <li><span class="letra">D</span><span class="nombre">Fundamentos de Base de Datos</span><span class="tag prog">Programación</span><span class="cred">4</span></li>
+              <li><span class="letra">E</span><span class="nombre">Inglés para la Comunicación Oral</span><span class="tag gen">General</span><span class="cred">2</span></li>
+              <li><span class="letra">F</span><span class="nombre">Modelos de Emprendimiento Informático</span><span class="tag gen">General</span><span class="cred">2</span></li>
+            </ul>
+          </article>
+
+          <article class="semestre">
+            <header>
+              <h3>Semestre IV</h3>
+              <span class="total">19 créditos</span>
+            </header>
+            <ul class="unidades">
+              <li><span class="letra">A</span><span class="nombre">Administración de Base de Datos</span><span class="tag prog">Programación</span><span class="cred">4</span></li>
+              <li><span class="letra">B</span><span class="nombre">Mantenimiento de Sistemas de Información</span><span class="tag prog">Programación</span><span class="cred">2</span></li>
+              <li><span class="letra">C</span><span class="nombre">Programación de Software Empresarial</span><span class="tag prog">Programación</span><span class="cred">5</span></li>
+              <li><span class="letra">D</span><span class="nombre">Administración y Gestión de Centros de Control de Sistemas Cerrados de TV e IP</span><span class="tag red">Redes</span><span class="cred">4</span></li>
+              <li><span class="letra">E</span><span class="nombre">Comprensión y Redacción en Inglés</span><span class="tag gen">General</span><span class="cred">2</span></li>
+              <li><span class="letra">F</span><span class="nombre">Fundamento de Innovación Tecnológica</span><span class="tag gen">General</span><span class="cred">2</span></li>
+            </ul>
+          </article>
+
+        </div>
+      </div>
+
+      <!-- ========== MODULO 3 (pendiente de completar) ========== -->
+      <div class="panel" id="panel-3" hidden>
+        <h3 class="panel-title">Módulo formativo 3 · Semestres V y VI</h3>
+        <div class="grid-2">
+
+          <article class="semestre">
+            <header>
+              <h3>Semestre V</h3>
+              <span class="total">?? créditos</span>
+            </header>
+            <ul class="unidades">
+              <li class="vacia"><span class="letra">A</span><span class="nombre">????????</span><span class="tag pend">???</span><span class="cred">?</span></li>
+              <li class="vacia"><span class="letra">B</span><span class="nombre">????????</span><span class="tag pend">???</span><span class="cred">?</span></li>
+              <li class="vacia"><span class="letra">C</span><span class="nombre">????????</span><span class="tag pend">???</span><span class="cred">?</span></li>
+              <li class="vacia"><span class="letra">D</span><span class="nombre">????????</span><span class="tag pend">???</span><span class="cred">?</span></li>
+              <li class="vacia"><span class="letra">E</span><span class="nombre">????????</span><span class="tag pend">???</span><span class="cred">?</span></li>
+              <li class="vacia"><span class="letra">F</span><span class="nombre">????????</span><span class="tag pend">???</span><span class="cred">?</span></li>
+            </ul>
+          </article>
+
+          <article class="semestre">
+            <header>
+              <h3>Semestre VI</h3>
+              <span class="total">?? créditos</span>
+            </header>
+            <ul class="unidades">
+              <li class="vacia"><span class="letra">A</span><span class="nombre">????????</span><span class="tag pend">???</span><span class="cred">?</span></li>
+              <li class="vacia"><span class="letra">B</span><span class="nombre">????????</span><span class="tag pend">???</span><span class="cred">?</span></li>
+              <li class="vacia"><span class="letra">C</span><span class="nombre">????????</span><span class="tag pend">???</span><span class="cred">?</span></li>
+              <li class="vacia"><span class="letra">D</span><span class="nombre">????????</span><span class="tag pend">???</span><span class="cred">?</span></li>
+              <li class="vacia"><span class="letra">E</span><span class="nombre">????????</span><span class="tag pend">???</span><span class="cred">?</span></li>
+              <li class="vacia"><span class="letra">F</span><span class="nombre">????????</span><span class="tag pend">???</span><span class="cred">?</span></li>
+            </ul>
+          </article>
+
+        </div>
+      </div>
+
+    </section>
+
+    <div class="m-cta">
+      <a href="carrera.html" class="btn-next" data-transition>← La carrera</a>
+      <a href="#" class="btn-next">Siguiente: Tecnologías →</a>
+    </div>
+
+  </main>
+
+  <footer class="m-footer">
+    Arquitectura de Plataformas y Servicios de Tecnologías de la Información
+  </footer>
+
+  <script src="js/lluvia.js"></script>
+  <script src="js/malla.js"></script>
+  <script src="js/transicion.js"></script>
+</body>
+</html>
