@@ -43,7 +43,28 @@
   </div>
 
   <main class="m-main">
-    <!-- AQUI VA EL CONTENIDO -->
+      <section class="toolbar" aria-label="Buscador y filtros">
+      <div class="search-box">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <input type="text" id="buscar" placeholder="Buscar herramienta (ej. Docker, Cisco, Python)" aria-label="Buscar herramienta" />
+      </div>
+      <div class="pills" id="pills"></div>
+    </section>
+
+    <p class="leyenda-estado">
+      <span><i class="status-dot dot-sug" style="position:static;"></i> Sugerida, por confirmar</span>
+      <span><i class="status-dot dot-pen" style="position:static;"></i> Por definir</span>
+    </p>
+
+    <div class="areas-wrapper" id="areas"></div>
+    <div class="vacio" id="vacio" hidden>
+      No se encontraron herramientas con esa búsqueda o filtro.
+    </div>
+
+    <div class="m-cta" style="margin-top: 3rem;">
+      <a href="malla.html" class="btn-next" data-transition>← Malla curricular</a>
+      <a href="#" class="btn-next">Siguiente: Proyectos →</a>
+    </div>
   </main>
 
   <footer class="m-footer">
