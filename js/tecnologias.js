@@ -226,6 +226,10 @@
   $modal.addEventListener('click', function (e) {
     if (e.target === $modal) cerrarModal();
   });
+    /* ===== 8. TECLADO ===== */
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && $modal.classList.contains('open')) cerrarModal();
+  });
   /* ===== ARRANQUE ===== */
   render();
 })();
