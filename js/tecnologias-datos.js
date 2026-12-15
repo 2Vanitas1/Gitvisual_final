@@ -90,7 +90,22 @@ const AREAS = [  {
       { name: "DB Browser for SQLite", slug: "dbbrowser", icon: DV + "sqlite/sqlite-original.svg", desc: "Herramienta visual de código abierto para crear y editar archivos SQLite.", learn: "Inspeccionar tablas locales, ejecutar consultas SQL y depurar datos." }
     ]
   },
-
+    {
+    id: "programacion",
+    title: "Programación",
+    color: "#8b5cf6",
+    items: [
+      { name: "Python", slug: "python", icon: DV + "python/python-original.svg", desc: "Lenguaje de sintaxis clara, usado en automatización, web y datos.", learn: "Estructuras de datos, programación orientada a objetos, scripts de administración y archivos." },
+      { name: "Java", slug: "java", icon: DV + "java/java-original.svg", desc: "Lenguaje orientado a objetos y fuertemente tipado, muy demandado en aplicaciones empresariales.", learn: "Clases, herencia, interfaces, colecciones y aplicaciones estructuradas." },
+      { name: "HTML", slug: "html5", icon: DV + "html5/html5-original.svg", desc: "Lenguaje de marcado estándar para estructurar el contenido de las páginas web.", learn: "Etiquetas semánticas, formularios, tablas, accesibilidad y estructura de proyectos web." },
+      { name: "PSeInt", slug: "pseint", icon: "", desc: "Herramienta educativa en español para aprender lógica de programación con pseudocódigo.", learn: "Algoritmos secuenciales, condicionales, bucles, arreglos y diagramas de flujo iniciales." },
+      { name: "Visual Studio Code", slug: "vscode", icon: DV + "vscode/vscode-original.svg", desc: "Editor de código ligero y extensible, con Git y depuración integrados.", learn: "Extensiones, terminal integrada, formateo de código y flujo de trabajo moderno." },
+      { name: "NetBeans", slug: "netbeans", icon: SI + "apachenetbeanside/1B6AC6", desc: "Entorno de desarrollo (IDE) enfocado en proyectos Java de escritorio y web.", learn: "Interfaces gráficas con Swing, proyectos Maven/Ant y depuración paso a paso." },
+      { name: "IntelliJ IDEA", slug: "intellij", icon: DV + "intellij/intellij-original.svg", desc: "IDE profesional de JetBrains con análisis inteligente de código y refactorización.", learn: "Desarrollo ágil en Java, autocompletado, control de versiones integrado y buenas prácticas." },
+      { name: "CSS", slug: "css3", icon: DV + "css3/css3-original.svg", status: "suggested", desc: "Lenguaje de hojas de estilo que define el diseño visual, los colores y la disposición de una web.", learn: "Flexbox, CSS Grid, diseño responsivo (media queries) y estilizado de interfaces." },
+      { name: "JavaScript", slug: "javascript", icon: DV + "javascript/javascript-original.svg", status: "suggested", desc: "Lenguaje de la web que aporta interactividad dinámica en el navegador.", learn: "Manipulación del DOM, eventos, consumo de APIs (Fetch) y lógica del lado del cliente." }
+    ]
+  },
 
 
 ];
