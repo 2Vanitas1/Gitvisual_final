@@ -17,3 +17,7 @@ Entrega final, pagina web trabajada para git visual.
 - Proyectos: pendiente
 - Campo laboral: pendiente
 - Recursos y contacto: pendiente
+
+
+## Módulo de tecnologías
+Página con las herramientas que se aprenden en la carrera, organizadas en 8 áreas, con buscador, filtros y ficha de detalle.
