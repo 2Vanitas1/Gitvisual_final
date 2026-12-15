@@ -121,5 +121,30 @@ const AREAS = [  {
         { name: "????????", slug: "sandbox2", icon: "", status: "pending", desc: "Espacio reservado para otra herramienta de aislamiento y pruebas controladas.", learn: "Observar el comportamiento de procesos, cambios en el registro y tráfico de red en un entorno contenido." }
       ]
     },
-
+      {
+    id: "diseno",
+    title: "Diseño y modelado",
+    color: "#ec4899",
+    items: [
+      { name: "Figma", slug: "figma", icon: DV + "figma/figma-original.svg", desc: "Herramienta colaborativa de diseño de interfaces (UX/UI) y prototipado en la nube.", learn: "Wireframes, sistemas de diseño con componentes y prototipos navegables antes de programar." },
+      { name: "Canva", slug: "canva", icon: DV + "canva/canva-original.svg", desc: "Plataforma de diseño gráfico para presentaciones, infografías y material visual.", learn: "Comunicación visual de proyectos técnicos y presentaciones académicas." },
+      { name: "PlantUML", slug: "plantuml", icon: "", desc: "Herramienta que genera diagramas UML y de arquitectura a partir de texto plano.", learn: "Diagramas de casos de uso, clases y secuencia, versionables en Git." },
+      { name: "????????", slug: "diagramas1", icon: "", status: "pending", desc: "Espacio reservado para una herramienta de diagramas de flujo, secuencia y actores. Ejemplos posibles: draw.io, StarUML, Visual Paradigm o Lucidchart.", learn: "Elaborar diagramas de flujo, procesos y topologías visuales." },
+      { name: "????????", slug: "diagramas2", icon: "", status: "pending", desc: "Espacio reservado para otra herramienta de modelado técnico o entidad-relación.", learn: "Documentar gráficamente sistemas, modelos de datos y arquitectura de software." }
+    ]
+  },
+    {
+    id: "herramientas",
+    title: "Herramientas de trabajo",
+    color: "#f59e0b",
+    items: [
+      { name: "Git", slug: "git", icon: DV + "git/git-original.svg", desc: "Sistema de control de versiones distribuido, estándar en el desarrollo de software.", learn: "Commits, ramas, fusiones (merge), resolución de conflictos e historial de cambios." },
+      { name: "GitHub", slug: "github", icon: SI + "github/ffffff", desc: "Plataforma de repositorios Git, colaboración y portafolio profesional.", learn: "Pull requests, issues, trabajo colaborativo y publicación con GitHub Pages." },
+      { name: "GitKraken", slug: "gitkraken", icon: SI + "gitkraken/179287", desc: "Cliente gráfico para visualizar el árbol de commits y gestionar repositorios Git.", learn: "Entender ramas de forma visual, usar stash y trabajar en equipo." },
+      { name: "GitLab", slug: "gitlab", icon: DV + "gitlab/gitlab-original.svg", desc: "Plataforma DevOps con repositorios Git, seguimiento de tareas e integración continua.", learn: "Repositorios privados, control de acceso por roles e introducción a pipelines CI/CD." },
+      { name: "Excel", slug: "excel", icon: "", desc: "Hoja de cálculo estándar para análisis de datos, inventarios, presupuestos y reportes.", learn: "Fórmulas lógicas y de búsqueda, tablas dinámicas, gráficos e inventarios de TI." },
+      { name: "Word", slug: "word", icon: "", desc: "Procesador de textos para documentación técnica, informes y manuales.", learn: "Estilos, tablas de contenido automáticas, normas de presentación e informes técnicos." },
+      { name: "PowerPoint", slug: "powerpoint", icon: "", desc: "Herramienta de presentaciones para exponer proyectos, propuestas y sustentaciones.", learn: "Síntesis visual de información técnica, estructura de diapositivas y defensa de proyectos." }
+    ]
+  },
 ];
