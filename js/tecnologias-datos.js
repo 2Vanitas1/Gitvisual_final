@@ -60,7 +60,7 @@ const AREAS = [  {
     color: "#6366f1",
     items: [
       { name: "Windows Server", slug: "windowsserver", icon: DV + "windows8/windows8-original.svg", desc: "Sistema operativo de Microsoft para administrar recursos, identidades y servicios de red.", learn: "Instalación de roles y características, almacenamiento y administración centralizada." },
-      { name: "Active Directory", slug: "activedirectory", icon: DV + "azure/azure-original.svg", desc: "Servicio de directorio de Microsoft para autenticar usuarios y equipos en un dominio.", learn: "Creación de dominios, unidades organizativas (OU), usuarios y políticas de grupo (GPO)." },
+      { name: "Active Directory", slug: "activedirectory", icon: "", desc: "Servicio de directorio de Microsoft para autenticar usuarios y equipos en un dominio.", learn: "Creación de dominios, unidades organizativas (OU), usuarios y políticas de grupo (GPO)." },
       { name: "Ubuntu Server", slug: "ubuntuserver", icon: DV + "ubuntu/ubuntu-plain.svg", desc: "Edición de Ubuntu sin entorno gráfico, optimizada para servidores web, nube y contenedores.", learn: "Administración por SSH, red con Netplan, firewall UFW y despliegue de servicios." },
       { name: "Red Hat Enterprise Linux", slug: "rhel", icon: DV + "redhat/redhat-original.svg", desc: "Distribución Linux empresarial, estándar en banca, telecomunicaciones y centros de datos.", learn: "Servicios con systemd, seguridad con SELinux, almacenamiento LVM y administración corporativa." },
       { name: "Apache", slug: "apache", icon: DV + "apache/apache-original.svg", desc: "Servidor web HTTP de código abierto, modular y de larga trayectoria.", learn: "Virtual Hosts, certificados SSL/TLS, módulos de reescritura y permisos web." },
