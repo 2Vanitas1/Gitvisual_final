@@ -171,7 +171,12 @@
       render();
     });
   }
+  /* ===== 6. CONTADORES ===== */
+  var totalHerramientas = 0;
+  AREAS.forEach(function (a) { totalHerramientas += a.items.length; });
 
+  document.getElementById('chip-areas').textContent = AREAS.length + ' áreas';
+  document.getElementById('chip-total').textContent = totalHerramientas + ' herramientas';
   crearPills();
   /* ===== ARRANQUE ===== */
   render();
