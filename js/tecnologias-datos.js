@@ -1,0 +1,76 @@
+/*
+  DATOS DE LA PAGINA DE TECNOLOGIAS
+  Aqui se editaran las herramientas. No hace falta tocar el resto del codigo.
+
+  Campos de cada herramienta:
+    name   -> nombre que se muestra
+    slug   -> identificador corto (sin espacios ni tildes)
+    icon   -> URL o ruta del logo. Si va vacio o falla, sale un cuadrito con iniciales
+    status -> "base" (por defecto), "suggested" (sugerida) o "pending" (por definir)
+    desc   -> que es
+    learn  -> que se practica con ella
+*/
+
+const DV = "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/";
+const SI = "https://cdn.simpleicons.org/";
+
+const AREAS = [  {
+    id: "sistemas",
+    title: "Equipos y sistemas",
+    color: "#0a84ff",
+    items: [
+      { name: "Windows 7", slug: "windows7", icon: DV + "windows8/windows8-original.svg", desc: "Sistema operativo de escritorio clásico de Microsoft, común en equipos antiguos y soporte técnico básico.", learn: "Instalación limpia, particionado MBR, controladores y compatibilidad de software antiguo." },
+      { name: "Windows 10", slug: "windows10", icon: DV + "windows8/windows8-original.svg", desc: "Sistema operativo estándar en estaciones de trabajo de empresas e instituciones educativas.", learn: "Usuarios locales, políticas de grupo, diagnóstico de fallos y optimización del rendimiento." },
+      { name: "Windows 11", slug: "windows11", icon: DV + "windows11/windows11-original.svg", desc: "Versión moderna de Windows con requisitos de seguridad como TPM 2.0 y Secure Boot.", learn: "Instalación en hardware moderno, seguridad del dispositivo y administración del sistema." },
+      { name: "Ubuntu", slug: "ubuntu", icon: DV + "ubuntu/ubuntu-plain.svg", desc: "Distribución Linux basada en Debian, fácil de usar y muy popular en desarrollo y nube.", learn: "Terminal Bash, paquetes con APT, permisos de archivos y entorno de desarrollo." },
+      { name: "Debian", slug: "debian", icon: DV + "debian/debian-original.svg", desc: "Distribución Linux reconocida por su estabilidad y su compromiso con el software libre.", learn: "Administración por consola, repositorios y bases sólidas para servidores." },
+      { name: "Linux Mint", slug: "linuxmint", icon: SI + "linuxmint/87CF3E", desc: "Distribución Linux amigable basada en Ubuntu, ideal para pasar desde Windows.", learn: "Personalización del escritorio, mantenimiento del sistema y herramientas gráficas y de consola." },
+      { name: "Fedora", slug: "fedora", icon: DV + "fedora/fedora-plain.svg", desc: "Distribución comunitaria patrocinada por Red Hat, con tecnologías Linux muy recientes.", learn: "Paquetes con DNF, introducción al ecosistema Red Hat y seguridad con SELinux." },
+      { name: "VirtualBox", slug: "virtualbox", icon: SI + "virtualbox/183A61", desc: "Programa gratuito para crear y ejecutar máquinas virtuales de prueba.", learn: "Laboratorios aislados, redes NAT e internas, instantáneas (snapshots) y pruebas de sistemas." },
+      { name: "VMware Workstation", slug: "vmware", icon: SI + "vmware/607078", desc: "Plataforma profesional de virtualización de escritorio para simular infraestructuras.", learn: "Clonación de máquinas virtuales, redes virtuales avanzadas y simulación de servidores." },
+      { name: "Rufus", slug: "rufus", icon: "", desc: "Utilidad ligera para crear USB booteables a partir de imágenes ISO.", learn: "Preparar medios de instalación de Windows y Linux con esquemas GPT/UEFI y MBR/BIOS." },
+      { name: "Ventoy", slug: "ventoy", icon: "", desc: "Herramienta que permite arrancar varias ISO desde un solo USB.", learn: "Armar un USB de soporte técnico con varios instaladores y herramientas de rescate." },
+      { name: "CPU-Z", slug: "cpuz", icon: "", desc: "Programa de diagnóstico que muestra el detalle del procesador, la placa base y la memoria RAM.", learn: "Identificar la arquitectura del hardware, frecuencias, latencias y componentes." },
+      { name: "MemTest86", slug: "memtest86", icon: "", desc: "Herramienta que arranca desde USB para comprobar el estado de la memoria RAM.", learn: "Detectar módulos de RAM defectuosos y pantallazos azules causados por hardware." },
+      { name: "Prime95", slug: "prime95", icon: "", desc: "Programa de cálculo intensivo usado para pruebas de estrés del procesador.", learn: "Medir temperaturas máximas, estabilidad de la fuente de poder y disipación." },
+      { name: "Clonezilla", slug: "clonezilla", icon: "", desc: "Sistema libre para clonar discos y particiones, útil para respaldos y despliegues masivos.", learn: "Crear imágenes maestras de sistemas y restaurar laboratorios completos con rapidez." }
+    ]
+  },
+    {
+    id: "redes",
+    title: "Redes e infraestructura",
+    color: "#00b4d8",
+    items: [
+      { name: "Cisco Packet Tracer", slug: "packettracer", icon: SI + "cisco/1BA0D7", desc: "Simulador visual de redes de Cisco para diseñar y probar topologías.", learn: "Configuración de routers y switches Cisco IOS, VLANs, enrutamiento y subredes." },
+      { name: "GNS3", slug: "gns3", icon: SI + "gns3/2B6598", desc: "Emulador de redes que ejecuta imágenes reales de sistemas operativos de red.", learn: "Simulación de topologías empresariales complejas con dispositivos virtuales y reales." },
+      { name: "Wireshark", slug: "wireshark", icon: SI + "wireshark/1679A7", desc: "Analizador de protocolos líder para inspeccionar el tráfico de red paquete por paquete.", learn: "Captura de tramas, análisis de TCP/IP, diagnóstico de latencia y detección de anomalías." },
+      { name: "Nmap", slug: "nmap", icon: "", desc: "Escáner de red de código abierto para descubrir equipos, puertos abiertos y servicios.", learn: "Auditoría de la superficie de red, detección de sistemas operativos y revisión de firewalls." },
+      { name: "PuTTY", slug: "putty", icon: DV + "putty/putty-original.svg", desc: "Cliente ligero de terminal para conexiones remotas por SSH, Telnet y puerto serial.", learn: "Acceso remoto seguro a servidores Linux y configuración inicial de equipos por consola." },
+      { name: "MikroTik RouterOS", slug: "mikrotik", icon: SI + "mikrotik/293239", desc: "Sistema de enrutamiento usado en equipos RouterBOARD y por proveedores de internet.", learn: "NAT, firewall, control de ancho de banda (Queues), VPN y balanceo de carga." },
+      { name: "Winbox", slug: "winbox", icon: SI + "mikrotik/293239", desc: "Utilidad gráfica oficial para administrar routers MikroTik por IP o por MAC.", learn: "Administración de interfaces y rutas, y monitoreo del tráfico en tiempo real." },
+      { name: "Ubiquiti UniFi", slug: "ubiquiti", icon: SI + "ubiquiti/0559C9", desc: "Ecosistema de puntos de acceso Wi-Fi, switches y controladores centralizados.", learn: "Redes inalámbricas corporativas, portales cautivos y gestión centralizada de puntos de acceso." },
+      { name: "iPerf3", slug: "iperf3", icon: "", status: "suggested", desc: "Herramienta de línea de comandos para medir el ancho de banda máximo de una red IP.", learn: "Pruebas de rendimiento TCP/UDP para certificar enlaces cableados e inalámbricos." },
+      { name: "Zabbix", slug: "zabbix", icon: SI + "zabbix/D40000", status: "suggested", desc: "Plataforma de monitoreo en tiempo real para redes, servidores y servicios.", learn: "Agentes, alertas tempranas, paneles de disponibilidad y protocolo SNMP." },
+      { name: "EVE-NG", slug: "eveng", icon: "", status: "suggested", desc: "Emulador de redes de varios fabricantes que se usa desde el navegador.", learn: "Laboratorios avanzados con equipos Cisco, MikroTik, Fortinet y servidores Linux." }
+    ]
+  },
+  {
+    id: "servidores",
+    title: "Servidores",
+    color: "#6366f1",
+    items: [
+      { name: "Windows Server", slug: "windowsserver", icon: DV + "windows8/windows8-original.svg", desc: "Sistema operativo de Microsoft para administrar recursos, identidades y servicios de red.", learn: "Instalación de roles y características, almacenamiento y administración centralizada." },
+      { name: "Active Directory", slug: "activedirectory", icon: DV + "azure/azure-original.svg", desc: "Servicio de directorio de Microsoft para autenticar usuarios y equipos en un dominio.", learn: "Creación de dominios, unidades organizativas (OU), usuarios y políticas de grupo (GPO)." },
+      { name: "Ubuntu Server", slug: "ubuntuserver", icon: DV + "ubuntu/ubuntu-plain.svg", desc: "Edición de Ubuntu sin entorno gráfico, optimizada para servidores web, nube y contenedores.", learn: "Administración por SSH, red con Netplan, firewall UFW y despliegue de servicios." },
+      { name: "Red Hat Enterprise Linux", slug: "rhel", icon: DV + "redhat/redhat-original.svg", desc: "Distribución Linux empresarial, estándar en banca, telecomunicaciones y centros de datos.", learn: "Servicios con systemd, seguridad con SELinux, almacenamiento LVM y administración corporativa." },
+      { name: "Apache", slug: "apache", icon: DV + "apache/apache-original.svg", desc: "Servidor web HTTP de código abierto, modular y de larga trayectoria.", learn: "Virtual Hosts, certificados SSL/TLS, módulos de reescritura y permisos web." },
+      { name: "Nginx", slug: "nginx", icon: DV + "nginx/nginx-original.svg", desc: "Servidor web de alto rendimiento y proxy inverso.", learn: "Sitios estáticos, configuración como proxy inverso y balanceo de carga." },
+      { name: "BIND (DNS)", slug: "bind", icon: "", desc: "Implementación de referencia del protocolo DNS para resolver nombres de dominio.", learn: "Zonas directas e inversas, registros A, CNAME y MX, y resolución interna de dominios." },
+      { name: "Servidor DHCP", slug: "dhcp", icon: "", desc: "Servicio que asigna automáticamente dirección IP, máscara, puerta de enlace y DNS.", learn: "Ámbitos (scopes), reservas por dirección MAC y tiempos de concesión." },
+      { name: "Samba", slug: "samba", icon: "", desc: "Implementación libre del protocolo SMB/CIFS para compartir archivos e impresoras entre Linux y Windows.", learn: "Carpetas compartidas en red con permisos por usuario y grupo en entornos mixtos." },
+      { name: "OpenSSH", slug: "openssh", icon: "", desc: "Conjunto de herramientas para administración remota cifrada y transferencia de archivos (SFTP).", learn: "Autenticación con llaves públicas y privadas, endurecimiento (hardening) y túneles SSH." },
+      { name: "Docker", slug: "docker", icon: DV + "docker/docker-original.svg", desc: "Plataforma de contenedores que empaqueta aplicaciones con todas sus dependencias.", learn: "Imágenes con Dockerfile, gestión de contenedores, volúmenes y redes aisladas." }
+    ]
+  },
+
+];
