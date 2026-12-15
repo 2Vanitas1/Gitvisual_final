@@ -178,6 +178,54 @@
   document.getElementById('chip-areas').textContent = AREAS.length + ' áreas';
   document.getElementById('chip-total').textContent = totalHerramientas + ' herramientas';
   crearPills();
+    /* ===== 7. FICHA DE DETALLE ===== */
+  var tileActivo = null;
+
+  var $modal = document.getElementById('tec-modal');
+  var $cerrar = document.getElementById('tec-cerrar');
+  var $logo = document.getElementById('tec-logo');
+  var $titulo = document.getElementById('tec-titulo');
+  var $area = document.getElementById('tec-area');
+  var $estado = document.getElementById('tec-estado');
+  var $desc = document.getElementById('tec-desc');
+  var $learn = document.getElementById('tec-learn');
+
+  function abrirModal(areaIdx, itemIdx, tile) {
+    var area = AREAS[areaIdx];
+    var item = area.items[itemIdx];
+    var estado = item.status || 'base';
+    tileActivo = tile;
+
+    $logo.innerHTML = '';
+    $logo.appendChild(crearIcono(item));
+    $titulo.textContent = item.name;
+    $area.textContent = area.title;
+    $estado.textContent = ESTADOS[estado];
+    $estado.className = 'tec-estado ' + estado;
+    $desc.textContent = item.desc;
+    $learn.textContent = item.learn;
+
+    $modal.classList.add('open');
+    $cerrar.focus();
+  }
+
+  function cerrarModal() {
+    $modal.classList.remove('open');
+    if (tileActivo) tileActivo.focus();
+  }
+
+  /* Un solo escuchador para todos los cuadritos */
+  $areas.addEventListener('click', function (e) {
+    var tile = e.target.closest('.tech-tile');
+    if (!tile) return;
+    abrirModal(Number(tile.dataset.area), Number(tile.dataset.item), tile);
+  });
+
+  $cerrar.addEventListener('click', cerrarModal);
+
+  $modal.addEventListener('click', function (e) {
+    if (e.target === $modal) cerrarModal();
+  });
   /* ===== ARRANQUE ===== */
   render();
 })();
