@@ -16,7 +16,7 @@
 
   /* ===== 2. LOGOS ===== */
   function normalizar(texto) {
-    return texto.toLowerCase();
+    return texto.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
   }
 
   function iniciales(nombre) {
