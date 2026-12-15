@@ -105,7 +105,21 @@ const AREAS = [  {
       { name: "CSS", slug: "css3", icon: DV + "css3/css3-original.svg", status: "suggested", desc: "Lenguaje de hojas de estilo que define el diseño visual, los colores y la disposición de una web.", learn: "Flexbox, CSS Grid, diseño responsivo (media queries) y estilizado de interfaces." },
       { name: "JavaScript", slug: "javascript", icon: DV + "javascript/javascript-original.svg", status: "suggested", desc: "Lenguaje de la web que aporta interactividad dinámica en el navegador.", learn: "Manipulación del DOM, eventos, consumo de APIs (Fetch) y lógica del lado del cliente." }
     ]
-  },
-
+    },
+      {
+      id: "seguridad",
+      title: "Seguridad",
+      color: "#ef4444",
+      items: [
+        { name: "Kali Linux", slug: "kalilinux", icon: SI + "kalilinux/557C94", desc: "Distribución Linux basada en Debian, especializada en auditoría de seguridad y pruebas de penetración.", learn: "Reconocimiento de activos, evaluación controlada de vulnerabilidades y análisis forense." },
+        { name: "Metasploit", slug: "metasploit", icon: SI + "metasploit/2596CD", desc: "Framework de ciberseguridad para desarrollar y probar exploits en entornos autorizados.", learn: "Ciclo de explotación, verificación de parches y simulación de amenazas en laboratorio." },
+        { name: "BitLocker", slug: "bitlocker", icon: DV + "windows11/windows11-original.svg", desc: "Cifrado de volumen completo integrado en las ediciones profesionales de Windows.", learn: "Proteger datos en reposo ante robo de equipos y gestionar claves de recuperación." },
+        { name: "Malwarebytes", slug: "malwarebytes", icon: "", desc: "Herramienta antimalware para detectar y eliminar amenazas persistentes y adware.", learn: "Análisis profundo de equipos comprometidos, cuarentena y limpieza de software malicioso." },
+        { name: "Bitwarden", slug: "bitwarden", icon: SI + "bitwarden/175DDC", desc: "Gestor de contraseñas de código abierto con cifrado de extremo a extremo.", learn: "Generar claves robustas, gestionar credenciales y usar autenticación en dos pasos (2FA)." },
+        { name: "ClamAV", slug: "clamav", icon: "", desc: "Motor antivirus de código abierto para detectar troyanos, virus y malware en servidores Linux.", learn: "Escaneo por consola, actualización de firmas y protección de servidores de archivos y correo." },
+        { name: "????????", slug: "sandbox1", icon: "", status: "pending", desc: "Espacio reservado para una herramienta de entorno aislado (sandbox). Ejemplos posibles: Windows Sandbox, Sandboxie-Plus o ANY.RUN.", learn: "Ejecutar archivos sospechosos de forma segura, sin afectar el sistema principal." },
+        { name: "????????", slug: "sandbox2", icon: "", status: "pending", desc: "Espacio reservado para otra herramienta de aislamiento y pruebas controladas.", learn: "Observar el comportamiento de procesos, cambios en el registro y tráfico de red en un entorno contenido." }
+      ]
+    },
 
 ];
