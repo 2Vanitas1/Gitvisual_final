@@ -36,4 +36,22 @@ const AREAS = [  {
       { name: "Clonezilla", slug: "clonezilla", icon: "", desc: "Sistema libre para clonar discos y particiones, útil para respaldos y despliegues masivos.", learn: "Crear imágenes maestras de sistemas y restaurar laboratorios completos con rapidez." }
     ]
   },
+    {
+    id: "redes",
+    title: "Redes e infraestructura",
+    color: "#00b4d8",
+    items: [
+      { name: "Cisco Packet Tracer", slug: "packettracer", icon: SI + "cisco/1BA0D7", desc: "Simulador visual de redes de Cisco para diseñar y probar topologías.", learn: "Configuración de routers y switches Cisco IOS, VLANs, enrutamiento y subredes." },
+      { name: "GNS3", slug: "gns3", icon: SI + "gns3/2B6598", desc: "Emulador de redes que ejecuta imágenes reales de sistemas operativos de red.", learn: "Simulación de topologías empresariales complejas con dispositivos virtuales y reales." },
+      { name: "Wireshark", slug: "wireshark", icon: SI + "wireshark/1679A7", desc: "Analizador de protocolos líder para inspeccionar el tráfico de red paquete por paquete.", learn: "Captura de tramas, análisis de TCP/IP, diagnóstico de latencia y detección de anomalías." },
+      { name: "Nmap", slug: "nmap", icon: "", desc: "Escáner de red de código abierto para descubrir equipos, puertos abiertos y servicios.", learn: "Auditoría de la superficie de red, detección de sistemas operativos y revisión de firewalls." },
+      { name: "PuTTY", slug: "putty", icon: DV + "putty/putty-original.svg", desc: "Cliente ligero de terminal para conexiones remotas por SSH, Telnet y puerto serial.", learn: "Acceso remoto seguro a servidores Linux y configuración inicial de equipos por consola." },
+      { name: "MikroTik RouterOS", slug: "mikrotik", icon: SI + "mikrotik/293239", desc: "Sistema de enrutamiento usado en equipos RouterBOARD y por proveedores de internet.", learn: "NAT, firewall, control de ancho de banda (Queues), VPN y balanceo de carga." },
+      { name: "Winbox", slug: "winbox", icon: SI + "mikrotik/293239", desc: "Utilidad gráfica oficial para administrar routers MikroTik por IP o por MAC.", learn: "Administración de interfaces y rutas, y monitoreo del tráfico en tiempo real." },
+      { name: "Ubiquiti UniFi", slug: "ubiquiti", icon: SI + "ubiquiti/0559C9", desc: "Ecosistema de puntos de acceso Wi-Fi, switches y controladores centralizados.", learn: "Redes inalámbricas corporativas, portales cautivos y gestión centralizada de puntos de acceso." },
+      { name: "iPerf3", slug: "iperf3", icon: "", status: "suggested", desc: "Herramienta de línea de comandos para medir el ancho de banda máximo de una red IP.", learn: "Pruebas de rendimiento TCP/UDP para certificar enlaces cableados e inalámbricos." },
+      { name: "Zabbix", slug: "zabbix", icon: SI + "zabbix/D40000", status: "suggested", desc: "Plataforma de monitoreo en tiempo real para redes, servidores y servicios.", learn: "Agentes, alertas tempranas, paneles de disponibilidad y protocolo SNMP." },
+      { name: "EVE-NG", slug: "eveng", icon: "", status: "suggested", desc: "Emulador de redes de varios fabricantes que se usa desde el navegador.", learn: "Laboratorios avanzados con equipos Cisco, MikroTik, Fortinet y servidores Linux." }
+    ]
+  },
 ];
