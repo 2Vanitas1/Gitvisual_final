@@ -139,7 +139,7 @@ const AREAS = [  {
     color: "#f59e0b",
     items: [
       { name: "Git", slug: "git", icon: DV + "git/git-original.svg", desc: "Sistema de control de versiones distribuido, estándar en el desarrollo de software.", learn: "Commits, ramas, fusiones (merge), resolución de conflictos e historial de cambios." },
-      { name: "GitHub", slug: "github", icon: SI + "github/ffffff", desc: "Plataforma de repositorios Git, colaboración y portafolio profesional.", learn: "Pull requests, issues, trabajo colaborativo y publicación con GitHub Pages." },
+      { name: "GitHub", slug: "github", icon: SI + "github/181717", desc: "Plataforma de repositorios Git, colaboración y portafolio profesional.", learn: "Pull requests, issues, trabajo colaborativo y publicación con GitHub Pages." },
       { name: "GitKraken", slug: "gitkraken", icon: SI + "gitkraken/179287", desc: "Cliente gráfico para visualizar el árbol de commits y gestionar repositorios Git.", learn: "Entender ramas de forma visual, usar stash y trabajar en equipo." },
       { name: "GitLab", slug: "gitlab", icon: DV + "gitlab/gitlab-original.svg", desc: "Plataforma DevOps con repositorios Git, seguimiento de tareas e integración continua.", learn: "Repositorios privados, control de acceso por roles e introducción a pipelines CI/CD." },
       { name: "Excel", slug: "excel", icon: "", desc: "Hoja de cálculo estándar para análisis de datos, inventarios, presupuestos y reportes.", learn: "Fórmulas lógicas y de búsqueda, tablas dinámicas, gráficos e inventarios de TI." },
