@@ -71,7 +71,34 @@
   <footer class="m-footer">
     Arquitectura de Plataformas y Servicios de Tecnologías de la Información
   </footer>
+    <!-- Ventana de detalle -->
+  <div class="tec-modal" id="tec-modal">
+    <div class="tec-card" role="dialog" aria-modal="true" aria-labelledby="tec-titulo">
+      <div class="tec-top">
+        <div class="tec-identity">
+          <div class="tec-logo" id="tec-logo"></div>
+          <div>
+            <h3 class="tec-titulo" id="tec-titulo">Nombre</h3>
+            <div class="tec-meta">
+              <span class="tec-area" id="tec-area">Área</span>
+              <span class="tec-estado base" id="tec-estado">Se usa en la carrera</span>
+            </div>
+          </div>
+        </div>
+        <button class="tec-cerrar" id="tec-cerrar" type="button" aria-label="Cerrar ventana">✕</button>
+      </div>
 
+      <div class="tec-seccion">
+        <h4>¿Qué es?</h4>
+        <p id="tec-desc"></p>
+      </div>
+
+      <div class="tec-seccion">
+        <h4>Qué se practica</h4>
+        <p id="tec-learn"></p>
+      </div>
+    </div>
+  </div>
   <script src="js/lluvia.js"></script>
   <script src="js/tecnologias-datos.js"></script>
   <script src="js/tecnologias.js"></script>
