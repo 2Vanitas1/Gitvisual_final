@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tecnologías | APSTI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/transicion.css" />
+  <link rel="stylesheet" href="css/modulo.css" />
+  <link rel="stylesheet" href="css/tecnologias.css" />
+</head>
+<body>
+
+  <div class="m-head">
+    <canvas id="lluvia-canvas" class="lluvia"></canvas>
+
+    <header class="m-topbar">
+      <div class="m-badge">
+        <a href="index.html" data-transition>← APSTI</a>
+      </div>
+      <nav class="m-nav">
+        <a href="carrera.html" data-transition>Carrera</a>
+        <a href="malla.html" data-transition>Malla</a>
+        <a href="tecnologias.html" class="active">Tecnologías</a>
+        <a href="#">Proyectos</a>
+      </nav>
+    </header>
+
+    <section class="m-hero">
+      <h1>Tecnologías</h1>
+      <p class="m-sub">Las herramientas que se aprenden en la carrera</p>
+      <p class="lead">
+        Sistemas operativos, redes, servidores, bases de datos, programación, seguridad y diseño.
+        Haz clic en cualquier logo para ver su ficha.
+      </p>
+      <div class="m-chips">
+        <span id="chip-areas">8 áreas</span>
+        <span id="chip-total">herramientas</span>
+        <span>Con buscador</span>
+      </div>
+    </section>
+  </div>
+
+  <main class="m-main">
+      <section class="toolbar" aria-label="Buscador y filtros">
+      <div class="search-box">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <input type="text" id="buscar" placeholder="Buscar herramienta (ej. Docker, Cisco, Python)" aria-label="Buscar herramienta" />
+      </div>
+      <div class="pills" id="pills"></div>
+    </section>
+
+    <p class="leyenda-estado">
+      <span><i class="status-dot dot-sug" style="position:static;"></i> Sugerida, por confirmar</span>
+      <span><i class="status-dot dot-pen" style="position:static;"></i> Por definir</span>
+    </p>
+
+    <div class="areas-wrapper" id="areas"></div>
+    <div class="vacio" id="vacio" hidden>
+      No se encontraron herramientas con esa búsqueda o filtro.
+    </div>
+
+    <div class="m-cta" style="margin-top: 3rem;">
+      <a href="malla.html" class="btn-next" data-transition>← Malla curricular</a>
+      <a href="#" class="btn-next">Siguiente: Proyectos →</a>
+    </div>
+  </main>
+
+  <footer class="m-footer">
+    Arquitectura de Plataformas y Servicios de Tecnologías de la Información
+  </footer>
+
+  <script src="js/lluvia.js"></script>
+  <script src="js/transicion.js"></script>
+</body>
+</html>
