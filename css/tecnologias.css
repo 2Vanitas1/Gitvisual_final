@@ -282,3 +282,24 @@
   justify-content: center;
   gap: 0.8rem;
 }
+
+
+/* ---------- Animaciones ---------- */
+@keyframes cardPop {
+  from { opacity: 0; transform: translateY(10px) scale(0.97); }
+  to   { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+.tech-tile {
+  animation: cardPop 0.35s cubic-bezier(0.22, 1, 0.36, 1) backwards;
+}
+
+.tech-tile:hover .tech-icon-wrap {
+  transform: scale(1.08);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tech-tile {
+    animation: none;
+  }
+}
