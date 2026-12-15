@@ -148,3 +148,15 @@ const AREAS = [  {
     ]
   },
 ];
+
+/* Colores de los cuadritos con iniciales (cuando no hay logo) */
+const COLORES_RESPALDO = {
+  windows7: "#0078d4", windows10: "#0078d4", windowsserver: "#0078d4",
+  rufus: "#2563eb", ventoy: "#0284c7", cpuz: "#7c3aed", memtest86: "#dc2626",
+  prime95: "#059669", clonezilla: "#d97706", nmap: "#0d9488", iperf3: "#4f46e5",
+  eveng: "#1d4ed8", bind: "#0369a1", dhcp: "#0891b2", samba: "#b91c1c",
+  openssh: "#334155", activedirectory: "#0078d4", pseint: "#0284c7",
+  malwarebytes: "#1d4ed8", clamav: "#dc2626", sandbox1: "#db2777",
+  sandbox2: "#db2777", plantuml: "#16a34a", diagramas1: "#e11d48",
+  diagramas2: "#e11d48", excel: "#15803d", word: "#1d4ed8", powerpoint: "#c2410c"
+};
