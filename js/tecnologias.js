@@ -145,6 +145,34 @@
     busqueda = normalizar(e.target.value.trim());
     render();
   });
+
+    /* ===== 5. FILTROS POR AREA ===== */
+  var $pills = document.getElementById('pills');
+
+  function crearPills() {
+    var datos = [{ id: 'all', title: 'Todas' }].concat(AREAS);
+    datos.forEach(function (a) {
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'pill' + (a.id === 'all' ? ' active' : '');
+      b.dataset.area = a.id;
+      b.textContent = a.title;
+      $pills.appendChild(b);
+    });
+
+    $pills.addEventListener('click', function (e) {
+      var b = e.target.closest('.pill');
+      if (!b) return;
+      Array.prototype.forEach.call($pills.children, function (p) {
+        p.classList.remove('active');
+      });
+      b.classList.add('active');
+      filtroArea = b.dataset.area;
+      render();
+    });
+  }
+
+  crearPills();
   /* ===== ARRANQUE ===== */
   render();
 })();
