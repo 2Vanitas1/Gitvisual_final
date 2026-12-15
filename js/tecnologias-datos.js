@@ -54,4 +54,23 @@ const AREAS = [  {
       { name: "EVE-NG", slug: "eveng", icon: "", status: "suggested", desc: "Emulador de redes de varios fabricantes que se usa desde el navegador.", learn: "Laboratorios avanzados con equipos Cisco, MikroTik, Fortinet y servidores Linux." }
     ]
   },
+  {
+    id: "servidores",
+    title: "Servidores",
+    color: "#6366f1",
+    items: [
+      { name: "Windows Server", slug: "windowsserver", icon: DV + "windows8/windows8-original.svg", desc: "Sistema operativo de Microsoft para administrar recursos, identidades y servicios de red.", learn: "Instalación de roles y características, almacenamiento y administración centralizada." },
+      { name: "Active Directory", slug: "activedirectory", icon: DV + "azure/azure-original.svg", desc: "Servicio de directorio de Microsoft para autenticar usuarios y equipos en un dominio.", learn: "Creación de dominios, unidades organizativas (OU), usuarios y políticas de grupo (GPO)." },
+      { name: "Ubuntu Server", slug: "ubuntuserver", icon: DV + "ubuntu/ubuntu-plain.svg", desc: "Edición de Ubuntu sin entorno gráfico, optimizada para servidores web, nube y contenedores.", learn: "Administración por SSH, red con Netplan, firewall UFW y despliegue de servicios." },
+      { name: "Red Hat Enterprise Linux", slug: "rhel", icon: DV + "redhat/redhat-original.svg", desc: "Distribución Linux empresarial, estándar en banca, telecomunicaciones y centros de datos.", learn: "Servicios con systemd, seguridad con SELinux, almacenamiento LVM y administración corporativa." },
+      { name: "Apache", slug: "apache", icon: DV + "apache/apache-original.svg", desc: "Servidor web HTTP de código abierto, modular y de larga trayectoria.", learn: "Virtual Hosts, certificados SSL/TLS, módulos de reescritura y permisos web." },
+      { name: "Nginx", slug: "nginx", icon: DV + "nginx/nginx-original.svg", desc: "Servidor web de alto rendimiento y proxy inverso.", learn: "Sitios estáticos, configuración como proxy inverso y balanceo de carga." },
+      { name: "BIND (DNS)", slug: "bind", icon: "", desc: "Implementación de referencia del protocolo DNS para resolver nombres de dominio.", learn: "Zonas directas e inversas, registros A, CNAME y MX, y resolución interna de dominios." },
+      { name: "Servidor DHCP", slug: "dhcp", icon: "", desc: "Servicio que asigna automáticamente dirección IP, máscara, puerta de enlace y DNS.", learn: "Ámbitos (scopes), reservas por dirección MAC y tiempos de concesión." },
+      { name: "Samba", slug: "samba", icon: "", desc: "Implementación libre del protocolo SMB/CIFS para compartir archivos e impresoras entre Linux y Windows.", learn: "Carpetas compartidas en red con permisos por usuario y grupo en entornos mixtos." },
+      { name: "OpenSSH", slug: "openssh", icon: "", desc: "Conjunto de herramientas para administración remota cifrada y transferencia de archivos (SFTP).", learn: "Autenticación con llaves públicas y privadas, endurecimiento (hardening) y túneles SSH." },
+      { name: "Docker", slug: "docker", icon: DV + "docker/docker-original.svg", desc: "Plataforma de contenedores que empaqueta aplicaciones con todas sus dependencias.", learn: "Imágenes con Dockerfile, gestión de contenedores, volúmenes y redes aisladas." }
+    ]
+  },
+
 ];
