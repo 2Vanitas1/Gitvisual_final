@@ -72,5 +72,40 @@ const AREAS = [  {
       { name: "Docker", slug: "docker", icon: DV + "docker/docker-original.svg", desc: "Plataforma de contenedores que empaqueta aplicaciones con todas sus dependencias.", learn: "Imágenes con Dockerfile, gestión de contenedores, volúmenes y redes aisladas." }
     ]
   },
+    {
+    id: "bases-datos",
+    title: "Bases de datos",
+    color: "#10b981",
+    items: [
+      { name: "MySQL", slug: "mysql", icon: DV + "mysql/mysql-original.svg", desc: "Sistema de bases de datos relacionales muy popular en aplicaciones web.", learn: "Modelo entidad-relación, consultas SQL, índices, claves foráneas y respaldos." },
+      { name: "MariaDB", slug: "mariadb", icon: DV + "mariadb/mariadb-original.svg", desc: "Bifurcación comunitaria de MySQL, compatible y estándar en muchas distribuciones Linux.", learn: "Motores de almacenamiento, privilegios de usuario y consultas relacionales." },
+      { name: "PostgreSQL", slug: "postgresql", icon: DV + "postgresql/postgresql-original.svg", desc: "Sistema de bases de datos objeto-relacional avanzado, enfocado en integridad y extensibilidad.", learn: "Tipos de datos avanzados, transacciones ACID, vistas y procedimientos almacenados." },
+      { name: "SQL Server", slug: "sqlserver", icon: DV + "microsoftsqlserver/microsoftsqlserver-plain.svg", desc: "Motor de base de datos relacional empresarial de Microsoft con lenguaje T-SQL.", learn: "Esquemas corporativos, triggers, procedimientos almacenados y administración de instancias." },
+      { name: "SQLite", slug: "sqlite", icon: DV + "sqlite/sqlite-original.svg", desc: "Motor SQL autocontenido y sin servidor, guardado en un único archivo.", learn: "Persistencia local en aplicaciones de escritorio y móviles, y prototipos rápidos." },
+      { name: "MongoDB", slug: "mongodb", icon: DV + "mongodb/mongodb-original.svg", desc: "Base de datos NoSQL orientada a documentos JSON de esquema flexible.", learn: "Operaciones CRUD en colecciones, documentos embebidos y consultas de agregación." },
+      { name: "Firebase", slug: "firebase", icon: DV + "firebase/firebase-plain.svg", desc: "Plataforma de Google en la nube con base de datos en tiempo real y autenticación.", learn: "Sincronización de datos en vivo, reglas de seguridad y backend rápido para apps." },
+      { name: "phpMyAdmin", slug: "phpmyadmin", icon: SI + "phpmyadmin/6C78AF", desc: "Herramienta web en PHP para administrar servidores MySQL y MariaDB.", learn: "Crear tablas de forma visual, importar y exportar scripts SQL y gestionar registros." },
+      { name: "SQL Server Management Studio", slug: "ssms", icon: DV + "microsoftsqlserver/microsoftsqlserver-plain.svg", desc: "Entorno oficial de Microsoft para configurar, administrar y consultar SQL Server.", learn: "Scripts T-SQL, planes de ejecución, diagramas de base de datos y copias de seguridad." },
+      { name: "XAMPP", slug: "xampp", icon: SI + "xampp/FB7A24", desc: "Paquete de servidor local que integra Apache, MariaDB, PHP y Perl.", learn: "Montar entornos de desarrollo web local y probar bases de datos." },
+      { name: "DB Browser for SQLite", slug: "dbbrowser", icon: DV + "sqlite/sqlite-original.svg", desc: "Herramienta visual de código abierto para crear y editar archivos SQLite.", learn: "Inspeccionar tablas locales, ejecutar consultas SQL y depurar datos." }
+    ]
+  },
+    {
+    id: "programacion",
+    title: "Programación",
+    color: "#8b5cf6",
+    items: [
+      { name: "Python", slug: "python", icon: DV + "python/python-original.svg", desc: "Lenguaje de sintaxis clara, usado en automatización, web y datos.", learn: "Estructuras de datos, programación orientada a objetos, scripts de administración y archivos." },
+      { name: "Java", slug: "java", icon: DV + "java/java-original.svg", desc: "Lenguaje orientado a objetos y fuertemente tipado, muy demandado en aplicaciones empresariales.", learn: "Clases, herencia, interfaces, colecciones y aplicaciones estructuradas." },
+      { name: "HTML", slug: "html5", icon: DV + "html5/html5-original.svg", desc: "Lenguaje de marcado estándar para estructurar el contenido de las páginas web.", learn: "Etiquetas semánticas, formularios, tablas, accesibilidad y estructura de proyectos web." },
+      { name: "PSeInt", slug: "pseint", icon: "", desc: "Herramienta educativa en español para aprender lógica de programación con pseudocódigo.", learn: "Algoritmos secuenciales, condicionales, bucles, arreglos y diagramas de flujo iniciales." },
+      { name: "Visual Studio Code", slug: "vscode", icon: DV + "vscode/vscode-original.svg", desc: "Editor de código ligero y extensible, con Git y depuración integrados.", learn: "Extensiones, terminal integrada, formateo de código y flujo de trabajo moderno." },
+      { name: "NetBeans", slug: "netbeans", icon: SI + "apachenetbeanside/1B6AC6", desc: "Entorno de desarrollo (IDE) enfocado en proyectos Java de escritorio y web.", learn: "Interfaces gráficas con Swing, proyectos Maven/Ant y depuración paso a paso." },
+      { name: "IntelliJ IDEA", slug: "intellij", icon: DV + "intellij/intellij-original.svg", desc: "IDE profesional de JetBrains con análisis inteligente de código y refactorización.", learn: "Desarrollo ágil en Java, autocompletado, control de versiones integrado y buenas prácticas." },
+      { name: "CSS", slug: "css3", icon: DV + "css3/css3-original.svg", status: "suggested", desc: "Lenguaje de hojas de estilo que define el diseño visual, los colores y la disposición de una web.", learn: "Flexbox, CSS Grid, diseño responsivo (media queries) y estilizado de interfaces." },
+      { name: "JavaScript", slug: "javascript", icon: DV + "javascript/javascript-original.svg", status: "suggested", desc: "Lenguaje de la web que aporta interactividad dinámica en el navegador.", learn: "Manipulación del DOM, eventos, consumo de APIs (Fetch) y lógica del lado del cliente." }
+    ]
+  },
+
 
 ];
