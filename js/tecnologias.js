@@ -16,7 +16,7 @@
 
   /* ===== 2. LOGOS ===== */
   function normalizar(texto) {
-    return texto.toLowerCase();
+    return texto.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
   }
 
   function iniciales(nombre) {
@@ -138,7 +138,13 @@
 
     $vacio.hidden = visibles > 0;
   }
+    /* ===== 4. BUSCADOR ===== */
+  var $buscar = document.getElementById('buscar');
 
+  $buscar.addEventListener('input', function (e) {
+    busqueda = normalizar(e.target.value.trim());
+    render();
+  });
   /* ===== ARRANQUE ===== */
   render();
 })();
